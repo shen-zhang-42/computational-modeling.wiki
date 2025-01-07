@@ -15,7 +15,7 @@ The **distribution** of a random variable is a probability measure defined on th
 ### Maximum Likelihood Estimation(MLE)
 Then, let's say, we do the coin tossing n times, which means we have n random variables $X_i(i = 1,2,...,n)$, and they are all subjected to the binary distribution B(p). Furthermore, the result of the first example doesn't influence the other, which means they are independent. This can be written as $X_1, X_2,...,X_n \stackrel{iid}{\sim} B(p)$, which means the variables are independent and identically distributed as $B(p)$. 
 
-Assume that the outcome of $X_i$ is $x_i (i = 1,2,...,n)$, then the probability of getting these results is $\Pi_{i=1}^n P(X_i = x_i)$. 
+Assume that the outcome of $X_i$ is $x_i (i = 1,2,...,n)$, then the probability of getting these results is $\Pi_{i=1}^n P(X_i = x_i)$. In this formula, $x_i = 1\ or\ 0$, then $P(X_i = x_i) = $
 
 
    
